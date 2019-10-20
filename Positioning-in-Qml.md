@@ -4,7 +4,7 @@ QML provides anchors to position different items relative to each others.
 
 For each item, there are 7 imaginary lines called anchor lines. An item can be placed in these anchor lines relative to another item(a parent or any sibling).
 
-![anchor-lines](images/abchor-lines.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/abchor-lines.png)
 
 The 7th anchor is `baseline`, for text items, it's an imaginary line on which a text rests.
 
@@ -17,7 +17,7 @@ You can use any of those 7 anchor line properties to place your item.
 
 We have a green rectangle at (10, 10). We want to align a blue rectangle just below it. We will align the top and left anchor line of the blue rectangle with the bottom and left anchor line of the green rectangle respectively.
 
-![anchor-lines](images/anchoring_example1.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example1.png)
 
 ```qml
 import QtQuick 2.12
@@ -53,13 +53,13 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchoring_example1_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example1_run.png)
 
 ### Example 2
 
 Now, we want the blue rectangle to be aligned on the right of the green rectangle, exactly at the middle of the right edge.
 
-![anchor-lines](images/anchoring_example2.png)
+![![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example2.png)
 
 ```qml
 import QtQuick 2.12
@@ -95,13 +95,13 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchoring_example2_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example2_run.png)
 
 ### Example 3
 
 We want to align a rectangle just below the baseline of text, on the right of text.
 
-![anchor-lines](images/anchoring_example3.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example3.png)
 
 ```qml
 import QtQuick 2.12
@@ -133,7 +133,7 @@ Window {
     }
 }
 ```
-![anchor-lines](images/anchoring_example3_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example3_run.png)
 
 
 
@@ -175,7 +175,7 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchoring_example_fill.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example_fill.png)
 
 
 In case of centerIn, verticalCenter and horizontalCenter anchor lines are aligned fully.
@@ -211,7 +211,7 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchoring_example_centerIn.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example_centerIn.png)
 
 
 By specifying multiple horizontal or vertical anchors you can control the size of an item. In the following case, the left and right rectangle have fixed width. The middle rectangle will always accupy the rest of spaces. 
@@ -257,13 +257,13 @@ Window {
 ```
 
 
-![anchor-lines](images/anchoring_example4_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_example4_run.png)
 
 ## Margins and Offsets
 
 Margins specify the amount of empty space to leave to the outside of an item's anchor. There are 4 types of margins(one for each edge).
 
-![anchor-lines](images/anchoring_margins.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_margins.png)
 
 `anchors.margin` will set the all the 4 margins.
 
@@ -304,7 +304,7 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchoring_margins_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_margins_run.png)
 
 Margins can also be negative.
 
@@ -345,11 +345,11 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchoring_negative_margins_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchoring_negative_margins_run.png)
 
 `offsets` allow positioning to be manipulated using the center anchor lines, `offset` specify empty space around the central anchor lines. -ve offset value will pull towards the corresponding axis(verticalCenterOffset towards x-axis) and +ve  offset pulls away from the corresponding axis. 
 
-![anchor-lines](images/anchors_offset.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchors_offset.png)
 
 ```qml
 import QtQuick 2.12
@@ -386,8 +386,5 @@ Window {
 }
 ```
 
-![anchor-lines](images/anchors_offset_run.png)
+![anchor lines](https://github.com/asit-dhal/qml-notes/blob/master/anchoring/anchors_offset_run.png)
 
-
-
-Thanks for reading. 
